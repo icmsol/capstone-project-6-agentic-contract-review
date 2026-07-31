@@ -1,0 +1,38 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "validation_timestamp_utc": "2026-07-31T22:45:58.814822+00:00",
+  "runtime": {
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+    "python_version": "3.12.13",
+    "hardware_accelerator_required": false
+  },
+  "technical_baseline": {
+    "model_name": "gpt-5.6-luna",
+    "openai_sdk_version": "2.52.0",
+    "pydantic_ai_version": "2.21.0",
+    "api_interface": "OpenAI Responses API",
+    "agent_framework": "Pydantic AI"
+  },
+  "validation_results": {
+    "openai_api_connectivity": "PASS",
+    "structured_output": "PASS",
+    "deterministic_tool_call": "PASS",
+    "tool_audit": [
+      {
+        "tool_name": "lookup_demo_record",
+        "record_id": "DEMO-001"
+      }
+    ],
+    "structured_result": {
+      "status": "PASS",
+      "record_id": "DEMO-001",
+      "record_title": "Synthetic Interface Validation Record",
+      "summary": "The synthetic record exists and states that it confirms deterministic tool calling and validated structured response."
+    }
+  },
+  "security": {
+    "credential_source": "Google Colab Secrets",
+    "credential_value_logged": false,
+    "credential_committed_to_repository": false
+  }
+}
