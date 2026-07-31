@@ -216,3 +216,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ============================================================
+# Capstone Project 6 — Credentials and sensitive local files
+# ============================================================
+
+.env
+.env.*
+!.env.example
+config.env
+secrets.env
+credentials.json
+service_account*.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local notebook and operating-system artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
