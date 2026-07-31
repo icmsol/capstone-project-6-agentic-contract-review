@@ -1,0 +1,78 @@
+{
+  "tools": [
+    {
+      "name": "search_official_corpus",
+      "purpose": "Find candidate official source records using normalized keyword and semantic retrieval.",
+      "inputs": {
+        "query": "str",
+        "top_k": "int"
+      },
+      "outputs": {
+        "records": "list[EvidenceRecord]"
+      },
+      "failure_behavior": "Return structured empty result and SEARCH_NO_RESULTS reason code."
+    },
+    {
+      "name": "retrieve_exact_clause",
+      "purpose": "Retrieve an official source record by exact clause identifier.",
+      "inputs": {
+        "clause_id": "str"
+      },
+      "outputs": {
+        "record": "EvidenceRecord"
+      },
+      "failure_behavior": "Return CLAUSE_NOT_FOUND and require escalation or refusal."
+    },
+    {
+      "name": "validate_clause_metadata",
+      "purpose": "Compare requested clause identifier and title against frozen official metadata.",
+      "inputs": {
+        "clause_id": "str",
+        "claimed_title": "str | None"
+      },
+      "outputs": {
+        "validation": "ValidationResult"
+      },
+      "failure_behavior": "Return mismatch reason code; never silently correct without disclosure."
+    },
+    {
+      "name": "assess_evidence_sufficiency",
+      "purpose": "Determine whether retrieved evidence directly supports the proposed response.",
+      "inputs": {
+        "request_text": "str",
+        "evidence_records": "list[EvidenceRecord]"
+      },
+      "outputs": {
+        "evidence_score": "float",
+        "gaps": "list[str]",
+        "sufficient": "bool"
+      },
+      "failure_behavior": "Fail closed and require human escalation."
+    },
+    {
+      "name": "classify_risk_and_escalation",
+      "purpose": "Apply deterministic scope, risk, confidence, and conflict rules.",
+      "inputs": {
+        "case_state": "CaseState"
+      },
+      "outputs": {
+        "risk_level": "str",
+        "escalate": "bool",
+        "reason_codes": "list[str]"
+      },
+      "failure_behavior": "Default to escalation."
+    },
+    {
+      "name": "write_audit_event",
+      "purpose": "Append a sanitized state transition, tool call, validation result, or disposition to JSONL.",
+      "inputs": {
+        "event": "AuditEvent"
+      },
+      "outputs": {
+        "written": "bool",
+        "event_id": "str"
+      },
+      "failure_behavior": "Mark audit failure and stop before final response."
+    }
+  ]
+}

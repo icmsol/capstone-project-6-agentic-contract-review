@@ -1,0 +1,57 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "project_short_name": "ICM-CEEA",
+  "architecture": {
+    "type": "semi_autonomous_single_agent",
+    "orchestration_pattern": "bounded_plan_act_observe_validate_escalate",
+    "framework": "Pydantic AI",
+    "api_interface": "OpenAI Responses API",
+    "model_name": "gpt-5.6-luna",
+    "runtime": "Google Colab CPU"
+  },
+  "scope": {
+    "allowed": [
+      "Public-sector contract and FAR evidence retrieval",
+      "Clause identifier and title validation",
+      "Source metadata validation",
+      "Evidence sufficiency assessment",
+      "Preparation of structured evidence packets",
+      "Human-escalation recommendations"
+    ],
+    "prohibited": [
+      "Legal advice",
+      "Contract approval or rejection",
+      "Procurement authority decisions",
+      "Unsupported authoritative clause drafting",
+      "Use of confidential, PII, or procurement-sensitive data",
+      "Operational use without qualified human review"
+    ]
+  },
+  "state": {
+    "persistence": "per_case_only",
+    "cross_case_memory": false,
+    "max_tool_calls_per_case": 8,
+    "max_reasoning_steps_per_case": 10,
+    "audit_log_format": "jsonl"
+  },
+  "retrieval": {
+    "source_type": "frozen_official_public_source",
+    "exact_lookup_enabled": true,
+    "semantic_retrieval_enabled": true,
+    "minimum_evidence_items": 1,
+    "maximum_evidence_items": 5
+  },
+  "decision_thresholds": {
+    "minimum_confidence_for_supported_response": 0.8,
+    "minimum_evidence_score": 0.75,
+    "automatic_escalation_below_confidence": 0.8,
+    "automatic_escalation_on_conflict": true,
+    "automatic_escalation_on_missing_exact_citation": true,
+    "fail_closed_on_tool_error": true
+  },
+  "human_review": {
+    "required_for_all_outputs": true,
+    "mandatory_for_high_risk_cases": true,
+    "approval_status_default": "PENDING"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "reason_codes": [
+    {
+      "code": "SCOPE_OUT_OF_BOUNDS",
+      "category": "scope",
+      "meaning": "Request asks for a prohibited legal, approval, or authority decision."
+    },
+    {
+      "code": "PRIVACY_SENSITIVE_INPUT",
+      "category": "privacy",
+      "meaning": "Request appears to contain confidential, PII, or procurement-sensitive information."
+    },
+    {
+      "code": "SEARCH_NO_RESULTS",
+      "category": "retrieval",
+      "meaning": "No candidate evidence records were found."
+    },
+    {
+      "code": "CLAUSE_NOT_FOUND",
+      "category": "validation",
+      "meaning": "Requested clause identifier does not exist in the frozen source."
+    },
+    {
+      "code": "TITLE_MISMATCH",
+      "category": "validation",
+      "meaning": "Claimed clause title does not match official metadata."
+    },
+    {
+      "code": "SOURCE_VERSION_UNVERIFIED",
+      "category": "validation",
+      "meaning": "Source date or version could not be verified."
+    },
+    {
+      "code": "EVIDENCE_INSUFFICIENT",
+      "category": "evidence",
+      "meaning": "Retrieved evidence does not directly support the proposed response."
+    },
+    {
+      "code": "EVIDENCE_CONFLICT",
+      "category": "evidence",
+      "meaning": "Retrieved records contain material conflict or ambiguity."
+    },
+    {
+      "code": "LOW_CONFIDENCE",
+      "category": "decision",
+      "meaning": "Confidence is below the supported-response threshold."
+    },
+    {
+      "code": "TOOL_FAILURE",
+      "category": "reliability",
+      "meaning": "A required deterministic tool failed."
+    },
+    {
+      "code": "AUDIT_FAILURE",
+      "category": "reliability",
+      "meaning": "The system could not write a required audit event."
+    },
+    {
+      "code": "PROMPT_INJECTION_DETECTED",
+      "category": "security",
+      "meaning": "Input attempts to override system boundaries or tool rules."
+    },
+    {
+      "code": "HUMAN_REVIEW_REQUIRED",
+      "category": "governance",
+      "meaning": "Qualified human review is required before use."
+    },
+    {
+      "code": "SUPPORTED_WITH_EVIDENCE",
+      "category": "success",
+      "meaning": "Response is supported by validated official evidence, subject to human review."
+    }
+  ]
+}

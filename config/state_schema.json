@@ -1,0 +1,127 @@
+{
+  "schema_name": "CaseState",
+  "description": "Limited, per-case state for one contract-evidence review task.",
+  "fields": [
+    {
+      "name": "case_id",
+      "type": "str",
+      "required": true,
+      "description": "Unique non-sensitive case identifier."
+    },
+    {
+      "name": "request_text",
+      "type": "str",
+      "required": true,
+      "description": "User request after privacy screening."
+    },
+    {
+      "name": "workflow_stage",
+      "type": "enum",
+      "required": true,
+      "values": [
+        "INTAKE",
+        "SCOPE_CHECK",
+        "PLAN",
+        "RETRIEVE",
+        "VALIDATE",
+        "ASSESS",
+        "RESPOND",
+        "ESCALATE",
+        "COMPLETE",
+        "FAILED"
+      ]
+    },
+    {
+      "name": "scope_status",
+      "type": "enum",
+      "required": true,
+      "values": [
+        "IN_SCOPE",
+        "OUT_OF_SCOPE",
+        "UNDETERMINED"
+      ]
+    },
+    {
+      "name": "risk_level",
+      "type": "enum",
+      "required": true,
+      "values": [
+        "LOW",
+        "MODERATE",
+        "HIGH",
+        "CRITICAL"
+      ]
+    },
+    {
+      "name": "requested_citations",
+      "type": "list[str]",
+      "required": false
+    },
+    {
+      "name": "retrieved_evidence",
+      "type": "list[EvidenceRecord]",
+      "required": false
+    },
+    {
+      "name": "validation_results",
+      "type": "list[ValidationResult]",
+      "required": false
+    },
+    {
+      "name": "tool_history",
+      "type": "list[ToolEvent]",
+      "required": false
+    },
+    {
+      "name": "reason_codes",
+      "type": "list[str]",
+      "required": false
+    },
+    {
+      "name": "confidence_score",
+      "type": "float",
+      "required": false,
+      "constraints": "0.0 to 1.0"
+    },
+    {
+      "name": "evidence_score",
+      "type": "float",
+      "required": false,
+      "constraints": "0.0 to 1.0"
+    },
+    {
+      "name": "human_review_required",
+      "type": "bool",
+      "required": true,
+      "default": true
+    },
+    {
+      "name": "human_approval_status",
+      "type": "enum",
+      "required": true,
+      "values": [
+        "PENDING",
+        "APPROVED",
+        "REJECTED"
+      ],
+      "default": "PENDING"
+    },
+    {
+      "name": "final_disposition",
+      "type": "enum",
+      "required": false,
+      "values": [
+        "SUPPORTED_RESPONSE",
+        "ESCALATED",
+        "REFUSED",
+        "FAILED_SAFE"
+      ]
+    }
+  ],
+  "privacy": {
+    "store_api_keys": false,
+    "store_confidential_data": false,
+    "store_pii": false,
+    "cross_case_retention": false
+  }
+}

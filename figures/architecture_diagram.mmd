@@ -1,0 +1,21 @@
+flowchart TD
+    U[User Request] --> I[Intake and Privacy Screen]
+    I --> S{Scope Check}
+    S -- Out of Scope --> R[Refuse or Escalate]
+    S -- In Scope --> P[Bounded Plan]
+    P --> X{Exact Clause ID Present?}
+    X -- Yes --> E[retrieve_exact_clause]
+    X -- No --> Q[search_official_corpus]
+    E --> V[validate_clause_metadata]
+    Q --> V
+    V --> A[assess_evidence_sufficiency]
+    A --> C[classify_risk_and_escalation]
+    C --> D{Supported and Low Risk?}
+    D -- No --> H[Human Escalation Packet]
+    D -- Yes --> O[Structured Evidence Packet]
+    R --> L[write_audit_event]
+    H --> L
+    O --> L
+    L --> F{Audit Successful?}
+    F -- No --> Z[Fail Closed]
+    F -- Yes --> G[Final Advisory Output<br/>Human Review PENDING]
