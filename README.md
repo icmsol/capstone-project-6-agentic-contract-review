@@ -200,3 +200,25 @@ not represented as recovered.
 - **Production readiness:** NOT CLAIMED
 - **Recommended disposition:** continue with human-supervised prototype use,
   final rubric validation, and controlled submission packaging.
+
+## Instruction-Referenced Report Filenames
+
+The controlling instructions reference multiple report filenames. To remove
+reviewer ambiguity, the accepted full analysis report is provided under each
+referenced filename:
+
+- `reports/module_summary.pdf`
+- `reports/Agentic_AI_Systems_Analysis_Report.pdf`
+- `reports/Agentic_AI_System_Design_Report.pdf`
+
+The shorter three-page overview is preserved separately as
+`reports/module_summary_concise.pdf`.
+
+## Final Rubric Status
+
+- **Strict rubric and submission audit:** PASS
+- **Rows passed:** 17/17
+- **Open gaps:** 0
+- **Required report filenames:** 3/3 complete
+- **Anonymous public repository access:** PASS
+- **Production readiness:** NOT CLAIMED
