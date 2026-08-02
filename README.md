@@ -138,6 +138,15 @@ The project uses a pinned Python environment and a saved executed notebook.
 
 See [Reproducibility Guide](docs/REPRODUCIBILITY.md).
 
+
+## Final Report Deliverables
+
+- [Full Analysis Report PDF](reports/Agentic_AI_Analysis_Report.pdf)
+- [Full Analysis Report DOCX](reports/Agentic_AI_Analysis_Report.docx)
+- [Module Summary PDF](reports/module_summary.pdf)
+- [System Architecture Figure](figures/agentic_system_architecture.png)
+- [Manual Visual Acceptance](reports/phase10_4_manual_visual_acceptance.md)
+
 ## Reviewer Navigation
 
 Recommended review order:
@@ -185,6 +194,8 @@ not represented as recovered.
 
 - **Controlled evaluation completion:** PASS
 - **Repository staging validation:** PASS
+- **Final report generation:** PASS
+- **Manual visual report review:** PASS
 - **Production readiness:** NOT CLAIMED
 - **Recommended disposition:** continue with human-supervised prototype use,
   final rubric validation, and controlled submission packaging.

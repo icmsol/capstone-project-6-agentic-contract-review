@@ -1,0 +1,7 @@
+document,label,page_index,page_number,text_character_count,embedded_image_count,width_pixels,height_pixels,nonwhite_ratio,edge_ink_ratio,clipping_warning,image_path
+Full Report,Cover,0,1,308,0,1224,1584,0.016118600217864924,0.0,False,/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/full_report/page-001-cover.png
+Full Report,Executive Summary,1,2,621,0,1224,1584,0.017764450056116723,0.0,False,/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/full_report/page-002-executive-summary.png
+Full Report,Final Page,10,11,191,1,1224,1584,0.15052485640720936,0.0,False,/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/full_report/page-011-final-page.png
+Module Summary,Module Cover,0,1,338,0,1224,1584,0.0174879926718162,0.0,False,/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/module_summary/page-001-module-cover.png
+Module Summary,Module Evaluation,1,2,932,1,1224,1584,0.06853254769921437,0.0,False,/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/module_summary/page-002-module-evaluation.png
+Module Summary,Module Conclusion,2,3,889,0,1224,1584,0.02728005133029643,0.0,False,/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/module_summary/page-003-module-conclusion.png

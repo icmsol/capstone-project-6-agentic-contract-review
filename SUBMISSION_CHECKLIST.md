@@ -44,7 +44,8 @@
 - [x] Reproducibility guide included.
 - [x] No file exceeds the GitHub 100 MB limit.
 - [x] No explicit unresolved markers detected.
-- [ ] Final analysis report PDF added.
+- [x] Final analysis report PDF added.
+- [x] Manual visual report review completed.
 - [ ] Final clean-run and rubric audit completed.
 - [ ] Final Git commit and public-link verification completed.
 

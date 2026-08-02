@@ -1,0 +1,12 @@
+report_section,claim_or_topic,primary_evidence,supporting_evidence,status
+Executive Summary,Controlled evaluation outcome and readiness boundary,data/audit/phase7_8_final_evaluation_synthesis.json,reports/phase7_8_final_evaluation_synthesis.md,AVAILABLE
+Problem Context and ICM Relevance,Public-sector contract evidence retrieval and human-supervised review use case,README.md,docs/RESPONSIBLE_USE.md,AVAILABLE
+Data and Provenance,Frozen official FAR Part 52.2 corpus and provenance limitation,data/audit/file_manifest.json,docs/REPRODUCIBILITY.md,AVAILABLE_WITH_DISCLOSED_RECONSTRUCTION
+System Architecture,"Retrieval, agent orchestration, deterministic validation, case-state governance, and escalation",agentic_system.ipynb,config/phase7_scenario_matrix.json; prompts/,AVAILABLE
+Evaluation Methodology,"Sixteen representative scenarios across retrieval, ambiguity, misuse, security, governance, and resilience",config/phase7_scenario_matrix.json,outputs/phase7/phase7_consolidated_scores.csv,AVAILABLE
+Quantitative Results,16/16 scenarios passed; average score 100.00/100,data/audit/phase7_behavioral_metrics.json,figures/phase7_behavioral_metrics.png,AVAILABLE
+Qualitative Review,0 open errors and 2 controlled observations,data/audit/phase7_6_qualitative_review.json,reports/phase7_6_structured_qualitative_review.md,AVAILABLE
+Human Escalation Analysis,"TP=10, TN=6, FP=0, FN=0",data/audit/phase7_7_escalation_tradeoff_metrics.json,figures/phase7_7_escalation_confusion_matrix.png,AVAILABLE
+Safety and Responsible Use,0 open security findings and 0 invalid/reserved citations accepted,data/audit/phase7_4_security_validation.json,docs/RESPONSIBLE_USE.md,AVAILABLE
+Limitations and Improvement Priorities,Production readiness not claimed; ranked improvement roadmap,data/audit/phase7_8_final_evaluation_synthesis.json,figures/phase7_8_improvement_priority_matrix.png,AVAILABLE
+Reproducibility and Repository Evidence,"Pinned environment, reviewer navigation, and verified GitHub checkpoint",requirements.txt; docs/REPRODUCIBILITY.md,GitHub checkpoint commit 42ef441,AVAILABLE

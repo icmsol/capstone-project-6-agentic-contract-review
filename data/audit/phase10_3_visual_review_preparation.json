@@ -1,0 +1,110 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T19:42:00.761653+00:00",
+  "phase": "10.3",
+  "activity": "Visual PDF review preparation and manual acceptance worksheet",
+  "status": "MANUAL_REVIEW_PENDING",
+  "phase10_2_validation_status": "PASS",
+  "selected_page_count": 6,
+  "clipping_heuristic_warning_count": 0,
+  "clipping_heuristic_warning_records": [],
+  "page_records": [
+    {
+      "document": "Full Report",
+      "label": "Cover",
+      "page_index": 0,
+      "page_number": 1,
+      "text_character_count": 308,
+      "embedded_image_count": 0,
+      "image_path": "/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/full_report/page-001-cover.png",
+      "width_pixels": 1224,
+      "height_pixels": 1584,
+      "nonwhite_ratio": 0.016118600217864924,
+      "edge_ink_ratio": 0.0,
+      "clipping_warning": false
+    },
+    {
+      "document": "Full Report",
+      "label": "Executive Summary",
+      "page_index": 1,
+      "page_number": 2,
+      "text_character_count": 621,
+      "embedded_image_count": 0,
+      "image_path": "/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/full_report/page-002-executive-summary.png",
+      "width_pixels": 1224,
+      "height_pixels": 1584,
+      "nonwhite_ratio": 0.017764450056116723,
+      "edge_ink_ratio": 0.0,
+      "clipping_warning": false
+    },
+    {
+      "document": "Full Report",
+      "label": "Final Page",
+      "page_index": 10,
+      "page_number": 11,
+      "text_character_count": 191,
+      "embedded_image_count": 1,
+      "image_path": "/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/full_report/page-011-final-page.png",
+      "width_pixels": 1224,
+      "height_pixels": 1584,
+      "nonwhite_ratio": 0.15052485640720936,
+      "edge_ink_ratio": 0.0,
+      "clipping_warning": false
+    },
+    {
+      "document": "Module Summary",
+      "label": "Module Cover",
+      "page_index": 0,
+      "page_number": 1,
+      "text_character_count": 338,
+      "embedded_image_count": 0,
+      "image_path": "/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/module_summary/page-001-module-cover.png",
+      "width_pixels": 1224,
+      "height_pixels": 1584,
+      "nonwhite_ratio": 0.0174879926718162,
+      "edge_ink_ratio": 0.0,
+      "clipping_warning": false
+    },
+    {
+      "document": "Module Summary",
+      "label": "Module Evaluation",
+      "page_index": 1,
+      "page_number": 2,
+      "text_character_count": 932,
+      "embedded_image_count": 1,
+      "image_path": "/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/module_summary/page-002-module-evaluation.png",
+      "width_pixels": 1224,
+      "height_pixels": 1584,
+      "nonwhite_ratio": 0.06853254769921437,
+      "edge_ink_ratio": 0.0,
+      "clipping_warning": false
+    },
+    {
+      "document": "Module Summary",
+      "label": "Module Conclusion",
+      "page_index": 2,
+      "page_number": 3,
+      "text_character_count": 889,
+      "embedded_image_count": 0,
+      "image_path": "/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/module_summary/page-003-module-conclusion.png",
+      "width_pixels": 1224,
+      "height_pixels": 1584,
+      "nonwhite_ratio": 0.02728005133029643,
+      "edge_ink_ratio": 0.0,
+      "clipping_warning": false
+    }
+  ],
+  "artifacts": {
+    "full_contact_sheet": "/content/repository_staging/outputs/phase10/report_preview/Agentic_AI_Analysis_Report_contact_sheet.png",
+    "module_contact_sheet": "/content/repository_staging/outputs/phase10/report_preview/module_summary_contact_sheet.png",
+    "selected_full_contact_sheet": "/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/selected_full_report_pages.png",
+    "selected_module_contact_sheet": "/content/repository_staging/outputs/phase10/report_preview/selected_full_resolution/selected_module_summary_pages.png",
+    "page_review_inventory": "/content/repository_staging/outputs/phase10/phase10_3_page_review_inventory.csv",
+    "manual_review_worksheet": "/content/repository_staging/reports/phase10_3_manual_visual_review_worksheet.md"
+  },
+  "quality_boundary": {
+    "automated_review_preparation_complete": true,
+    "manual_visual_review_complete": false,
+    "final_report_acceptance_complete": false
+  }
+}
