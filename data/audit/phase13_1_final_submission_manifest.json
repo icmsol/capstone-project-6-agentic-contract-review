@@ -1,0 +1,93 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T21:21:11.962610+00:00",
+  "phase": "13.1",
+  "activity": "Final repository freeze, submission package, and public GitHub verification",
+  "status": "READY_FOR_PLATFORM_SUBMISSION",
+  "repository": {
+    "url": "https://github.com/icmsol/capstone-project-6-agentic-contract-review",
+    "branch": "main"
+  },
+  "rubric": {
+    "rows_passed": 17,
+    "rows_total": 17,
+    "open_gaps": 0
+  },
+  "notebook": {
+    "path": "agentic_system.ipynb",
+    "sha256": "caf19ff04df99d6eb082557b3e75c1b588087b8aa35dd018f2e6589a53d53a83",
+    "total_cells": 97,
+    "executed_code_cells": 6,
+    "saved_output_count": 53,
+    "saved_error_count": 0
+  },
+  "reports": {
+    "primary_report": {
+      "path": "reports/Agentic_AI_Analysis_Report.pdf",
+      "page_count": 11,
+      "text_character_count": 16852,
+      "sha256": "202f050f5ff1c5d84e1cebb97bcddef8dba1cd7abe249d384dcd7007a41c7d9f",
+      "size_bytes": 518485
+    },
+    "required_aliases": [
+      {
+        "path": "reports/module_summary.pdf",
+        "page_count": 11,
+        "sha256": "202f050f5ff1c5d84e1cebb97bcddef8dba1cd7abe249d384dcd7007a41c7d9f",
+        "matches_primary_checksum": true
+      },
+      {
+        "path": "reports/Agentic_AI_Systems_Analysis_Report.pdf",
+        "page_count": 11,
+        "sha256": "202f050f5ff1c5d84e1cebb97bcddef8dba1cd7abe249d384dcd7007a41c7d9f",
+        "matches_primary_checksum": true
+      },
+      {
+        "path": "reports/Agentic_AI_System_Design_Report.pdf",
+        "page_count": 11,
+        "sha256": "202f050f5ff1c5d84e1cebb97bcddef8dba1cd7abe249d384dcd7007a41c7d9f",
+        "matches_primary_checksum": true
+      }
+    ],
+    "concise_summary": {
+      "path": "reports/module_summary_concise.pdf",
+      "page_count": 3,
+      "text_character_count": 2163,
+      "sha256": "6635f98962447cac6d10aedf0e11c94a406eecb0171d115ecacd7aec81918c5b",
+      "size_bytes": 207909
+    }
+  },
+  "required_repository_paths": {
+    "count": 19,
+    "missing_count": 0,
+    "paths": [
+      "README.md",
+      "SUBMISSION_CHECKLIST.md",
+      "agentic_system.ipynb",
+      "requirements.txt",
+      "docs/REPRODUCIBILITY.md",
+      "docs/RESPONSIBLE_USE.md",
+      "docs/EVIDENCE_GUIDE.md",
+      "figures/agentic_system_architecture.png",
+      "reports/Agentic_AI_Analysis_Report.pdf",
+      "reports/module_summary.pdf",
+      "reports/Agentic_AI_Systems_Analysis_Report.pdf",
+      "reports/Agentic_AI_System_Design_Report.pdf",
+      "reports/module_summary_concise.pdf",
+      "data/audit/phase7_8_final_evaluation_synthesis.json",
+      "data/audit/phase10_4_manual_visual_acceptance.json",
+      "data/audit/phase11_1_clean_environment_reproducibility_validation.json",
+      "data/audit/phase11_2_reproducibility_acceptance.json",
+      "data/audit/phase12_1_strict_rubric_audit.json",
+      "data/audit/phase12_3_final_rubric_acceptance.json"
+    ]
+  },
+  "inventory": {
+    "file_count": 163,
+    "path": "/content/repository_staging/outputs/phase13/phase13_1_final_submission_inventory.csv"
+  },
+  "boundaries": {
+    "production_readiness_claim": "NOT CLAIMED",
+    "platform_submission_pending_user_action": true
+  }
+}

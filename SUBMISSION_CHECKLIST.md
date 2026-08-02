@@ -62,3 +62,9 @@ clean reproducibility validation, rubric audit, and GitHub closeout.
 - [x] Open blocker, major, and minor gaps equal zero.
 - [x] All instruction-referenced report filenames validated.
 - [x] Anonymous public repository access validated.
+- [x] Final repository artifact inventory completed.
+- [x] Final public GitHub verification completed.
+- [x] Final submission package archived to Google Drive.
+- [x] Submission-details write-up created.
+- [ ] Submit the public GitHub repository through the learning platform.
+- [ ] Confirm submission status in the learning platform.
