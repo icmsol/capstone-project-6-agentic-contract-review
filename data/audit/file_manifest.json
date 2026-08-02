@@ -1,0 +1,46 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T17:00:49.867985+00:00",
+  "manifest_status": "RECONSTRUCTED_DURING_CLOSEOUT",
+  "original_phase4_manifest_available": false,
+  "reconstruction_reason": "The original Phase 4 file_manifest.json was not present in Google Drive loose files, the five scanned project archives, or Git history. This replacement records the current verified source and corpus files and preserves that provenance limitation.",
+  "reconstruction_basis": [
+    "Current public GitHub repository data files",
+    "Restored local data files available from checksum-verified Phase 7 archives",
+    "Saved executed notebook references"
+  ],
+  "official_source_snapshot_references": {
+    "fac_2026_01_reference_found": true,
+    "effective_2026_03_13_reference_found": true,
+    "far_part_52_2_reference_found": false
+  },
+  "file_count": 3,
+  "files": [
+    {
+      "origin": "repository",
+      "path": "/content/capstone-project-6-agentic-contract-review/data/README.md",
+      "filename": "README.md",
+      "size_bytes": 234,
+      "sha256": "023960a4501651a318a4f7ff2ea54bc58f382fcc4ec0ec068da6bffdb53481e0"
+    },
+    {
+      "origin": "repository",
+      "path": "/content/capstone-project-6-agentic-contract-review/data/processed/README.md",
+      "filename": "README.md",
+      "size_bytes": 174,
+      "sha256": "d81b1f98940c8ea4b14f113380a17adb83a23d043e94663a8962f4213fd7ecc3"
+    },
+    {
+      "origin": "repository",
+      "path": "/content/capstone-project-6-agentic-contract-review/data/raw/README.md",
+      "filename": "README.md",
+      "size_bytes": 167,
+      "sha256": "d8f549e64b32ed71e309a72ef26f2f3ed552d5c5e08e5a3a7ca2c2ebeb3265da"
+    }
+  ],
+  "security": {
+    "credential_values_included": false,
+    "confidential_client_data_included": false,
+    "public_source_only": true
+  }
+}

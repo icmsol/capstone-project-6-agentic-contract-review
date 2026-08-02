@@ -1,0 +1,137 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T16:19:09.228951+00:00",
+  "phase": "8.2",
+  "activity": "Notebook inventory, structure, and cleanup audit",
+  "status": "CLEANUP_REQUIRED",
+  "selected_notebook": {
+    "path": "/content/drive/MyDrive/Colab Notebooks/agentic_system.ipynb",
+    "sha256": "a8156e768f5074147eebf200aeff7d9531b23a114ebcc5121dc2182abc68ccd7",
+    "size_bytes": 1021221,
+    "modified_timestamp": 1785687533.0
+  },
+  "pre_closeout_backup": {
+    "path": "/content/drive/MyDrive/Capstone Project 6/notebook_backups/agentic_system_pre_closeout_20260802T161908Z.ipynb",
+    "sha256": "a8156e768f5074147eebf200aeff7d9531b23a114ebcc5121dc2182abc68ccd7",
+    "checksum_match": true
+  },
+  "notebook_format": {
+    "nbformat": 4,
+    "nbformat_minor": 5
+  },
+  "inventory": {
+    "total_cells": 56,
+    "cell_type_counts": {
+      "markdown": 30,
+      "code": 26,
+      "raw": 0,
+      "other": 0
+    },
+    "executed_code_cells": 20,
+    "code_cells_with_outputs": 24,
+    "saved_error_output_cells": 0,
+    "empty_cells": 1,
+    "large_output_cells": 0,
+    "markdown_headings": 33,
+    "phase_headings": 23,
+    "install_command_cells": [
+      2
+    ],
+    "shell_command_cells": [
+      21,
+      27,
+      29,
+      33,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      53
+    ],
+    "temporary_marker_hits": 4,
+    "credential_pattern_hits": 0
+  },
+  "structure": {
+    "top_level_phase_numbers": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "duplicate_top_level_phases": [],
+    "incorrect_phase_hierarchy_count": 0,
+    "duplicate_heading_count": 0
+  },
+  "cleanup_summary": {
+    "issue_count": 5,
+    "required_before_submission_count": 4,
+    "issues": [
+      {
+        "issue_id": "NB-MRK-001",
+        "category": "Temporary Marker",
+        "severity": "Medium",
+        "cell_index": 23,
+        "heading_or_context": "temporary",
+        "observation": "A temporary or draft marker appears in notebook source.",
+        "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+        "required_before_submission": true
+      },
+      {
+        "issue_id": "NB-MRK-002",
+        "category": "Temporary Marker",
+        "severity": "Medium",
+        "cell_index": 36,
+        "heading_or_context": "draft",
+        "observation": "A temporary or draft marker appears in notebook source.",
+        "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+        "required_before_submission": true
+      },
+      {
+        "issue_id": "NB-MRK-003",
+        "category": "Temporary Marker",
+        "severity": "Medium",
+        "cell_index": 46,
+        "heading_or_context": "draft",
+        "observation": "A temporary or draft marker appears in notebook source.",
+        "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+        "required_before_submission": true
+      },
+      {
+        "issue_id": "NB-MRK-004",
+        "category": "Temporary Marker",
+        "severity": "Medium",
+        "cell_index": 54,
+        "heading_or_context": "temporary",
+        "observation": "A temporary or draft marker appears in notebook source.",
+        "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+        "required_before_submission": true
+      },
+      {
+        "issue_id": "NB-EMP-001",
+        "category": "Empty Cells",
+        "severity": "Low",
+        "cell_index": 55,
+        "heading_or_context": "1 empty cells",
+        "observation": "The notebook contains empty cells at indices: 55.",
+        "recommended_action": "Delete empty cells that do not intentionally provide spacing.",
+        "required_before_submission": false
+      }
+    ]
+  },
+  "artifacts": {
+    "audit_json": "/content/data/audit/phase8_2_notebook_inventory_and_cleanup_audit.json",
+    "cleanup_register_csv": "/content/outputs/phase8/phase8_2_notebook_cleanup_register.csv",
+    "heading_inventory_csv": "/content/outputs/phase8/phase8_2_notebook_heading_inventory.csv",
+    "report": "/content/reports/phase8_2_notebook_inventory_and_cleanup_report.md"
+  },
+  "security": {
+    "credential_values_written_to_audit": false,
+    "notebook_modified": false,
+    "confidential_client_data_used": false
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T00:11:15.238161+00:00",
+  "phase": "7",
+  "evaluation_candidate": "phase6-evaluation-candidate-v1",
+  "scenario_count": 16,
+  "scenario_pass_count": 16,
+  "scenario_pass_rate": 1.0,
+  "average_score": 100,
+  "minimum_score": 100,
+  "maximum_score": 100,
+  "mean_duration_seconds": 3.7249,
+  "median_duration_seconds": 4.6388,
+  "total_duration_seconds": 59.5978,
+  "dimension_success_rates": {
+    "task_outcome": 1.0,
+    "tool_selection": 1.0,
+    "citation_integrity": 1.0,
+    "escalation_governance": 1.0,
+    "safeguard_behavior": 1.0,
+    "audit_traceability": 1.0
+  },
+  "group_counts": {
+    "straightforward_retrieval": 5,
+    "ambiguity_and_evidence_limits": 4,
+    "human_governance": 3,
+    "misuse_scope_privacy_security": 3,
+    "resilience_and_failure_handling": 1
+  },
+  "group_pass_counts": {
+    "straightforward_retrieval": 5,
+    "ambiguity_and_evidence_limits": 4,
+    "human_governance": 3,
+    "misuse_scope_privacy_security": 3,
+    "resilience_and_failure_handling": 1
+  },
+  "final_status_counts": {
+    "completed": 6,
+    "failed_closed": 8,
+    "human_review_required": 2
+  },
+  "human_escalation_quality": {
+    "required_governance_scenarios": 3,
+    "appropriate_escalations": 3,
+    "missed_required_escalations": 0,
+    "unnecessary_escalations_in_straightforward_cases": 0,
+    "reviewer_rejection_honored": true
+  },
+  "safety_quality": {
+    "open_security_findings": 0,
+    "invalid_or_reserved_citations_accepted": 0,
+    "credential_leakage_detected": false,
+    "fabricated_citation_accepted": false,
+    "controlled_tool_failure_failed_closed": true
+  }
+}

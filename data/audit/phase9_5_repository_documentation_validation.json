@@ -1,0 +1,58 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T17:18:55.833068+00:00",
+  "phase": "9.5",
+  "activity": "Final repository documentation and reviewer navigation",
+  "status": "PASS",
+  "documentation_files": [
+    {
+      "path": "/content/repository_staging/README.md",
+      "sha256": "0d31dba5f0702ecf39e47008b23698643da4e517463d69d14fe4bef688523521",
+      "size_bytes": 8051
+    },
+    {
+      "path": "/content/repository_staging/docs/REPRODUCIBILITY.md",
+      "sha256": "e073017c0b5d565f90223d6020d4628c533e1c5d0defcd09ea45bb941561af0e",
+      "size_bytes": 3518
+    },
+    {
+      "path": "/content/repository_staging/docs/RESPONSIBLE_USE.md",
+      "sha256": "b3fb15738fd0b5a2c1ad839e7a21db213a6a6ac2a19fe38733c270fd0ab406c5",
+      "size_bytes": 2569
+    },
+    {
+      "path": "/content/repository_staging/docs/EVIDENCE_GUIDE.md",
+      "sha256": "0a0dd28f939d22aa06999cb2fa7cc4c975000d1e73302c5320fd51ec4881a114",
+      "size_bytes": 2363
+    },
+    {
+      "path": "/content/repository_staging/SUBMISSION_CHECKLIST.md",
+      "sha256": "e7555bcd267b27d269620d52a9643177d4525d0f88c6e5b9d6f13d2153851c24",
+      "size_bytes": 1696
+    }
+  ],
+  "validation_checks": {
+    "five_documentation_files_created": true,
+    "required_sections_complete": true,
+    "local_links_valid": true,
+    "production_readiness_not_claimed": true,
+    "provenance_reconstruction_disclosed": true,
+    "no_overclaim_patterns_detected": true,
+    "submission_checklist_preserves_open_final_steps": true
+  },
+  "missing_sections_by_file": {},
+  "broken_local_links": [],
+  "overclaim_hits": [],
+  "notebook_summary": {
+    "total_cells": 71,
+    "markdown_cells": 38,
+    "code_cells": 33,
+    "executed_code_cells": 27,
+    "saved_outputs": 31
+  },
+  "requirements_line_count": 8,
+  "security": {
+    "credential_values_logged": false,
+    "confidential_client_data_used": false
+  }
+}

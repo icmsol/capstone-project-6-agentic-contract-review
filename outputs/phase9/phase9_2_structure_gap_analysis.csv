@@ -1,0 +1,2 @@
+item,expected_kind,target_path,target_exists,parent_path,parent_exists,parent_siblings,purpose,recommended_action
+requirements.txt,file,/content/capstone-project-6-agentic-contract-review/requirements.txt,False,/content/capstone-project-6-agentic-contract-review,True,"["".git"", "".gitignore"", ""PHASE_3_DESIGN_CHECKLIST.md"", ""README.md"", ""agentic_system.ipynb"", ""config"", ""data"", ""figures"", ""outputs"", ""prompts"", ""reports""]",Complete reproducible Python environment.,Create or populate this item during repository organization.

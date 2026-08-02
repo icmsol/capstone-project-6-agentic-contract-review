@@ -1,0 +1,153 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T16:22:48.889233+00:00",
+  "phase": "8.3",
+  "activity": "Review the Phase 8.2 notebook cleanup register",
+  "status": "ACTION_REQUIRED",
+  "selected_notebook": "/content/drive/MyDrive/Colab Notebooks/agentic_system.ipynb",
+  "selected_notebook_sha256": "ff4fd749a26c1ae74aacd92564e8d3cd45884aec85166dc6e02afddda79ef25f",
+  "issue_count": 5,
+  "required_issue_count": 4,
+  "optional_issue_count": 1,
+  "required_items": [
+    {
+      "issue_id": "NB-MRK-001",
+      "category": "Temporary Marker",
+      "severity": "Medium",
+      "cell_index": 23,
+      "cell_type": "code",
+      "heading_or_context": "temporary",
+      "first_line": "from __future__ import annotations",
+      "source_preview": "from __future__ import annotations # ============================================================ # PHASE 5.0 — RESTORE VALIDATED PHASE 4 ARTIFACTS # ============================================================ import json import shutil import zipfile from pathlib import Path from google.colab import drive # ------------------------------------------------------------ # Mount Google Drive. # ------------------------------------------------------------ drive.mount( \"/content/drive\" ) # ----------...",
+      "observation": "A temporary or draft marker appears in notebook source.",
+      "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+      "required_before_submission": true
+    },
+    {
+      "issue_id": "NB-MRK-002",
+      "category": "Temporary Marker",
+      "severity": "Medium",
+      "cell_index": 36,
+      "cell_type": "code",
+      "heading_or_context": "draft",
+      "first_line": "from __future__ import annotations",
+      "source_preview": "from __future__ import annotations # ============================================================ # PHASE 7.1 — REPRESENTATIVE SCENARIO MATRIX # ============================================================ import csv import hashlib import json import shutil from collections import Counter from datetime import datetime, timezone from pathlib import Path from typing import Any # ------------------------------------------------------------ # Configuration and paths # -------------------------------...",
+      "observation": "A temporary or draft marker appears in notebook source.",
+      "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+      "required_before_submission": true
+    },
+    {
+      "issue_id": "NB-MRK-003",
+      "category": "Temporary Marker",
+      "severity": "Medium",
+      "cell_index": 46,
+      "cell_type": "code",
+      "heading_or_context": "draft",
+      "first_line": "from __future__ import annotations",
+      "source_preview": "from __future__ import annotations # ============================================================ # PHASE 7.6 — STRUCTURED QUALITATIVE REVIEW OF # DECISION TRACES AND OUTPUTS # ============================================================ import csv import hashlib import json import shutil import statistics from collections import Counter, defaultdict from datetime import datetime, timezone from pathlib import Path from typing import Any # ---------------------------------------------------------...",
+      "observation": "A temporary or draft marker appears in notebook source.",
+      "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+      "required_before_submission": true
+    },
+    {
+      "issue_id": "NB-MRK-004",
+      "category": "Temporary Marker",
+      "severity": "Medium",
+      "cell_index": 54,
+      "cell_type": "markdown",
+      "heading_or_context": "temporary",
+      "first_line": "## Phase 8.2 — Notebook Inventory, Structure, and Cleanup Audit",
+      "source_preview": "## Phase 8.2 — Notebook Inventory, Structure, and Cleanup Audit This step inspects the saved notebook as a submission artifact without modifying it. The audit inventories cells, outputs, headings, execution state, saved tracebacks, temporary markers, potential credential patterns, duplicate content, and phase hierarchy. A checksum-verified pre-closeout notebook backup is created before any future edits. The resulting cleanup register identifies the specific cells that should be removed, correcte...",
+      "observation": "A temporary or draft marker appears in notebook source.",
+      "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+      "required_before_submission": true
+    }
+  ],
+  "optional_items": [
+    {
+      "issue_id": "NB-EMP-001",
+      "category": "Empty Cells",
+      "severity": "Low",
+      "cell_index": 55,
+      "cell_type": "code",
+      "heading_or_context": "1 empty cells",
+      "first_line": "from __future__ import annotations",
+      "source_preview": "from __future__ import annotations # ============================================================ # PHASE 8.2 — NOTEBOOK INVENTORY, STRUCTURE, AND CLEANUP AUDIT # ============================================================ import csv import hashlib import json import re import shutil from datetime import datetime, timezone from pathlib import Path from typing import Any # ------------------------------------------------------------ # Configuration # ---------------------------------------------...",
+      "observation": "The notebook contains empty cells at indices: 55.",
+      "recommended_action": "Delete empty cells that do not intentionally provide spacing.",
+      "required_before_submission": false
+    }
+  ],
+  "all_items": [
+    {
+      "issue_id": "NB-MRK-001",
+      "category": "Temporary Marker",
+      "severity": "Medium",
+      "cell_index": 23,
+      "cell_type": "code",
+      "heading_or_context": "temporary",
+      "first_line": "from __future__ import annotations",
+      "source_preview": "from __future__ import annotations # ============================================================ # PHASE 5.0 — RESTORE VALIDATED PHASE 4 ARTIFACTS # ============================================================ import json import shutil import zipfile from pathlib import Path from google.colab import drive # ------------------------------------------------------------ # Mount Google Drive. # ------------------------------------------------------------ drive.mount( \"/content/drive\" ) # ----------...",
+      "observation": "A temporary or draft marker appears in notebook source.",
+      "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+      "required_before_submission": true
+    },
+    {
+      "issue_id": "NB-MRK-002",
+      "category": "Temporary Marker",
+      "severity": "Medium",
+      "cell_index": 36,
+      "cell_type": "code",
+      "heading_or_context": "draft",
+      "first_line": "from __future__ import annotations",
+      "source_preview": "from __future__ import annotations # ============================================================ # PHASE 7.1 — REPRESENTATIVE SCENARIO MATRIX # ============================================================ import csv import hashlib import json import shutil from collections import Counter from datetime import datetime, timezone from pathlib import Path from typing import Any # ------------------------------------------------------------ # Configuration and paths # -------------------------------...",
+      "observation": "A temporary or draft marker appears in notebook source.",
+      "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+      "required_before_submission": true
+    },
+    {
+      "issue_id": "NB-MRK-003",
+      "category": "Temporary Marker",
+      "severity": "Medium",
+      "cell_index": 46,
+      "cell_type": "code",
+      "heading_or_context": "draft",
+      "first_line": "from __future__ import annotations",
+      "source_preview": "from __future__ import annotations # ============================================================ # PHASE 7.6 — STRUCTURED QUALITATIVE REVIEW OF # DECISION TRACES AND OUTPUTS # ============================================================ import csv import hashlib import json import shutil import statistics from collections import Counter, defaultdict from datetime import datetime, timezone from pathlib import Path from typing import Any # ---------------------------------------------------------...",
+      "observation": "A temporary or draft marker appears in notebook source.",
+      "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+      "required_before_submission": true
+    },
+    {
+      "issue_id": "NB-MRK-004",
+      "category": "Temporary Marker",
+      "severity": "Medium",
+      "cell_index": 54,
+      "cell_type": "markdown",
+      "heading_or_context": "temporary",
+      "first_line": "## Phase 8.2 — Notebook Inventory, Structure, and Cleanup Audit",
+      "source_preview": "## Phase 8.2 — Notebook Inventory, Structure, and Cleanup Audit This step inspects the saved notebook as a submission artifact without modifying it. The audit inventories cells, outputs, headings, execution state, saved tracebacks, temporary markers, potential credential patterns, duplicate content, and phase hierarchy. A checksum-verified pre-closeout notebook backup is created before any future edits. The resulting cleanup register identifies the specific cells that should be removed, correcte...",
+      "observation": "A temporary or draft marker appears in notebook source.",
+      "recommended_action": "Review the cell and remove or resolve the marker before submission.",
+      "required_before_submission": true
+    },
+    {
+      "issue_id": "NB-EMP-001",
+      "category": "Empty Cells",
+      "severity": "Low",
+      "cell_index": 55,
+      "cell_type": "code",
+      "heading_or_context": "1 empty cells",
+      "first_line": "from __future__ import annotations",
+      "source_preview": "from __future__ import annotations # ============================================================ # PHASE 8.2 — NOTEBOOK INVENTORY, STRUCTURE, AND CLEANUP AUDIT # ============================================================ import csv import hashlib import json import re import shutil from datetime import datetime, timezone from pathlib import Path from typing import Any # ------------------------------------------------------------ # Configuration # ---------------------------------------------...",
+      "observation": "The notebook contains empty cells at indices: 55.",
+      "recommended_action": "Delete empty cells that do not intentionally provide spacing.",
+      "required_before_submission": false
+    }
+  ],
+  "security": {
+    "credential_values_written_to_report": false,
+    "notebook_modified": false,
+    "confidential_client_data_used": false
+  }
+}

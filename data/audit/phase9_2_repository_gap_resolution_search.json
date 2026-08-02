@@ -1,0 +1,153 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T16:45:41.970488+00:00",
+  "phase": "9.2",
+  "activity": "Repository gap resolution and archive recovery search",
+  "status": "PARTIAL_RECOVERY",
+  "repository_path": "/content/capstone-project-6-agentic-contract-review",
+  "missing_structure_analysis": [
+    {
+      "item": "requirements.txt",
+      "expected_kind": "file",
+      "target_path": "/content/capstone-project-6-agentic-contract-review/requirements.txt",
+      "target_exists": false,
+      "parent_path": "/content/capstone-project-6-agentic-contract-review",
+      "parent_exists": true,
+      "parent_siblings": "[\".git\", \".gitignore\", \"PHASE_3_DESIGN_CHECKLIST.md\", \"README.md\", \"agentic_system.ipynb\", \"config\", \"data\", \"figures\", \"outputs\", \"prompts\", \"reports\"]",
+      "purpose": "Complete reproducible Python environment.",
+      "recommended_action": "Create or populate this item during repository organization."
+    }
+  ],
+  "missing_evidence_filenames": [
+    "file_manifest.json",
+    "phase5_completion_audit.json",
+    "phase6_smoke_test_validation.json"
+  ],
+  "candidate_counts": {
+    "file_manifest.json": 0,
+    "phase5_completion_audit.json": 1,
+    "phase6_smoke_test_validation.json": 1
+  },
+  "recoverable_filenames": [
+    "phase5_completion_audit.json",
+    "phase6_smoke_test_validation.json"
+  ],
+  "unresolved_filenames": [
+    "file_manifest.json"
+  ],
+  "recommended_candidates": [
+    {
+      "filename": "phase5_completion_audit.json",
+      "source_type": "ZIP Archive Member",
+      "source_container": "/content/drive/MyDrive/Capstone Project 6/runtime_backups/phase5_evidence_backup_20260801T230227Z.zip",
+      "source_member_or_path": "data/audit/phase5_completion_audit.json",
+      "size_bytes": 1771,
+      "sha256": "4aa5489f30d7643f69766310171e14d5ab7646db4bb8bbae599126720fc22ff8",
+      "manifest_sha256": "",
+      "manifest_match": "",
+      "modified_timestamp": 1785625354.0,
+      "recovery_quality": "Archive member without manifest hash",
+      "candidate_count_for_filename": 1,
+      "recommended_candidate": true
+    },
+    {
+      "filename": "phase6_smoke_test_validation.json",
+      "source_type": "ZIP Archive Member",
+      "source_container": "/content/drive/MyDrive/Capstone Project 6/runtime_backups/phase6-evaluation-candidate-v1_20260801T231419Z.zip",
+      "source_member_or_path": "data/audit/phase6_smoke_test_validation.json",
+      "size_bytes": 4452,
+      "sha256": "136ca78acc302aa1cfe917ee8c29d1aa81ad68a51b4bd87664d387350ae9991d",
+      "manifest_sha256": "",
+      "manifest_match": "",
+      "modified_timestamp": 1785626060.0,
+      "recovery_quality": "Archive member without manifest hash",
+      "candidate_count_for_filename": 1,
+      "recommended_candidate": true
+    }
+  ],
+  "notebook_references": {
+    "file_manifest.json": [
+      {
+        "cell_index": 61,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": false,
+        "source_first_line": "from __future__ import annotations"
+      },
+      {
+        "cell_index": 64,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": false,
+        "source_first_line": "from __future__ import annotations"
+      }
+    ],
+    "phase5_completion_audit.json": [
+      {
+        "cell_index": 31,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": true,
+        "source_first_line": "from __future__ import annotations"
+      },
+      {
+        "cell_index": 33,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": false,
+        "source_first_line": "from __future__ import annotations"
+      },
+      {
+        "cell_index": 61,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": false,
+        "source_first_line": "from __future__ import annotations"
+      },
+      {
+        "cell_index": 64,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": false,
+        "source_first_line": "from __future__ import annotations"
+      }
+    ],
+    "phase6_smoke_test_validation.json": [
+      {
+        "cell_index": 33,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": true,
+        "source_first_line": "from __future__ import annotations"
+      },
+      {
+        "cell_index": 61,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": false,
+        "source_first_line": "from __future__ import annotations"
+      },
+      {
+        "cell_index": 64,
+        "cell_type": "code",
+        "source_hit": true,
+        "output_hit": false,
+        "source_first_line": "from __future__ import annotations"
+      }
+    ]
+  },
+  "zip_archives_scanned": 5,
+  "zip_scan_errors": [],
+  "artifacts": {
+    "candidate_csv": "/content/outputs/phase9/phase9_2_evidence_recovery_candidates.csv",
+    "structure_csv": "/content/outputs/phase9/phase9_2_structure_gap_analysis.csv",
+    "audit_json": "/content/data/audit/phase9_2_repository_gap_resolution_search.json",
+    "report": "/content/reports/phase9_2_repository_gap_resolution_search.md"
+  },
+  "security": {
+    "repository_modified": false,
+    "candidate_files_extracted": false,
+    "credentials_used": false,
+    "confidential_client_data_used": false
+  }
+}

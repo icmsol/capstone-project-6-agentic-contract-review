@@ -1,0 +1,13 @@
+gap_id,category,item,present,required,purpose,candidate_source,recommended_action
+STRUCT-001,Expected Repository Structure,README.md,True,True,"Primary reviewer navigation, setup, architecture, limitations, and responsible-use documentation.",,Retain and validate.
+STRUCT-002,Expected Repository Structure,agentic_system.ipynb,True,True,Executed end-to-end implementation and evaluation notebook.,,Retain and validate.
+STRUCT-003,Expected Repository Structure,requirements.txt,False,True,Complete reproducible Python environment.,,Create or populate this item during repository organization.
+STRUCT-004,Expected Repository Structure,config,True,True,Versioned configuration and evaluation scenario definitions.,,Retain and validate.
+STRUCT-005,Expected Repository Structure,data/audit,True,True,"Machine-readable provenance, validation, and completion evidence.",,Retain and validate.
+STRUCT-006,Expected Repository Structure,outputs,True,True,"Reviewer-facing score tables, logs, and evaluation outputs.",,Retain and validate.
+STRUCT-007,Expected Repository Structure,reports,True,True,Final analysis report and supporting review summaries.,,Retain and validate.
+STRUCT-008,Expected Repository Structure,figures,True,True,Behavioral metrics and evaluation figures.,,Retain and validate.
+STRUCT-009,Expected Repository Structure,prompts,True,True,Versioned agent instructions and prompt artifacts.,,Retain and validate.
+EVID-010,Early-Phase Evidence,file_manifest.json,False,True,Restore the early implementation evidence omitted from the Phase 7 closeout archive.,,Locate or regenerate this evidence before final repository freeze.
+EVID-011,Early-Phase Evidence,phase5_completion_audit.json,False,True,Restore the early implementation evidence omitted from the Phase 7 closeout archive.,,Locate or regenerate this evidence before final repository freeze.
+EVID-012,Early-Phase Evidence,phase6_smoke_test_validation.json,False,True,Restore the early implementation evidence omitted from the Phase 7 closeout archive.,,Locate or regenerate this evidence before final repository freeze.

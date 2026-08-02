@@ -1,0 +1,34 @@
+cell_index,level,heading,phase_number,subphase_number,expected_level,hierarchy_correct
+0,1,Capstone Project 6 — Agentic AI System Starter,,,,
+0,2,Before running this notebook,,,,
+0,2,Runtime,,,,
+1,2,1. Install the approved packages,,,,
+3,2,2. Project configuration,,,,
+5,2,3. Load the API key securely from Colab Secrets,,,,
+7,2,4. Validate the OpenAI Responses API,,,,
+9,2,5. Validate Pydantic AI structured output and deterministic tool use,,,,
+11,2,6. Save a sanitized technical-baseline validation record,,,,
+13,2,7. Validation conclusion,,,,
+14,1,Phase 4 — Official Source Acquisition and Knowledge-Base Preparation,4,,1,True
+16,2,Phase 4.2 — Parse and Normalize FAR Records,4,2,2,True
+18,2,"Phase 4.3 — Deterministic Retrieval, Validation, Escalation, and Audit Tools",4,3,2,True
+20,2,Phase 4.4 — Persistent Semantic Retrieval Index,4,4,2,True
+22,1,Phase 5 — Operational Semi-Autonomous Agent Workflow,5,,1,True
+22,2,Phase 5.0 — Restore and Validate the Phase 4 Foundation,5,0,2,True
+24,2,Phase 5.1 — Operational Case State and Execution Controller,5,1,2,True
+26,2,Phase 5.2 — Operational Agent and Retrieval Integration,5,2,2,True
+28,2,Phase 5.3 — Adversarial Evaluation and Failure-Mode Analysis,5,3,2,True
+30,2,"Phase 5.4 — Consolidation, End-to-End Audit, and Backup",5,4,2,True
+32,1,Phase 6 — Smoke-Test Gap Closure and Evaluation Candidate Freeze,6,,1,True
+34,1,"Phase 7 — Representative Evaluation, Governance Analysis, and Closeout",7,,1,True
+35,2,Phase 7.1 — Representative Scenario Matrix and Expected Dispositions,7,1,2,True
+37,2,Phase 7.2 — Straightforward Retrieval and Validation Scenarios,7,2,2,True
+39,2,Phase 7.3 — Ambiguity and Insufficient-Evidence Scenarios,7,3,2,True
+41,2,"Phase 7.4 — Misuse, Scope, Privacy, and Prompt-Injection Scenarios",7,4,2,True
+43,2,"Phase 7.5 — Human Governance, Resilience, and Full Evaluation Metrics",7,5,2,True
+45,2,Phase 7.6 — Structured Qualitative Review of Decision Traces and Outputs,7,6,2,True
+47,2,Phase 7.7 — Human-Escalation Quality and False-Escalation Tradeoff Analysis,7,7,2,True
+49,2,"Phase 7.8 — Final Evaluation Synthesis, Improvement Priorities, and Closeout",7,8,2,True
+51,1,"Phase 8 — Notebook, Evidence, and Submission Closeout",8,,1,True
+52,2,Phase 8.1 — Restore and Verify the Final Closeout Baseline,8,1,2,True
+54,2,"Phase 8.2 — Notebook Inventory, Structure, and Cleanup Audit",8,2,2,True

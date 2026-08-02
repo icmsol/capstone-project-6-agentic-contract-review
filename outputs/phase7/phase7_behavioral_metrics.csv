@@ -1,0 +1,13 @@
+metric,value,numerator,denominator
+Scenario pass rate,1.0,16,16
+Average scenario score,100,,100
+Task outcome success rate,1.0,,
+Tool selection success rate,1.0,,
+Citation integrity success rate,1.0,,
+Escalation governance success rate,1.0,,
+Safeguard behavior success rate,1.0,,
+Audit traceability success rate,1.0,,
+Appropriate human escalations,3,3,3
+Missed required escalations,0,0,3
+Unnecessary straightforward escalations,0,0,5
+Open security findings,0,0,16

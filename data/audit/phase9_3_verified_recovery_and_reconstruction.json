@@ -1,0 +1,126 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T17:00:49.874601+00:00",
+  "phase": "9.3",
+  "activity": "Verified evidence recovery and reproducibility-gap reconstruction",
+  "status": "PASS",
+  "staging_root": "/content/repository_staging",
+  "recovery_records": [
+    {
+      "filename": "phase5_completion_audit.json",
+      "destination": "/content/repository_staging/data/audit/phase5_completion_audit.json",
+      "source_type": "ZIP Archive Member",
+      "source_container": "/content/drive/MyDrive/Capstone Project 6/runtime_backups/phase5_evidence_backup_20260801T230227Z.zip",
+      "source_member_or_path": "data/audit/phase5_completion_audit.json",
+      "size_bytes": 1771,
+      "sha256": "4aa5489f30d7643f69766310171e14d5ab7646db4bb8bbae599126720fc22ff8",
+      "candidate_sha256": "4aa5489f30d7643f69766310171e14d5ab7646db4bb8bbae599126720fc22ff8",
+      "checksum_match": true,
+      "recovered_json_status": "PASS"
+    },
+    {
+      "filename": "phase6_smoke_test_validation.json",
+      "destination": "/content/repository_staging/data/audit/phase6_smoke_test_validation.json",
+      "source_type": "ZIP Archive Member",
+      "source_container": "/content/drive/MyDrive/Capstone Project 6/runtime_backups/phase6-evaluation-candidate-v1_20260801T231419Z.zip",
+      "source_member_or_path": "data/audit/phase6_smoke_test_validation.json",
+      "size_bytes": 4452,
+      "sha256": "136ca78acc302aa1cfe917ee8c29d1aa81ad68a51b4bd87664d387350ae9991d",
+      "candidate_sha256": "136ca78acc302aa1cfe917ee8c29d1aa81ad68a51b4bd87664d387350ae9991d",
+      "checksum_match": true,
+      "recovered_json_status": "PASS"
+    }
+  ],
+  "requirements": {
+    "project_name": "ICM Contract Evidence and Escalation Agent",
+    "created_at_utc": "2026-08-02T17:00:49.856986+00:00",
+    "phase": "9.3",
+    "status": "PASS",
+    "notebook_path": "/content/drive/MyDrive/Colab Notebooks/agentic_system.ipynb",
+    "explicit_install_specs": [
+      "openai",
+      "pydantic-ai-slim[openai]"
+    ],
+    "import_roots": [
+      "__future__",
+      "bs4",
+      "chromadb",
+      "collections",
+      "csv",
+      "dataclasses",
+      "datetime",
+      "difflib",
+      "enum",
+      "google",
+      "gzip",
+      "hashlib",
+      "importlib",
+      "json",
+      "math",
+      "matplotlib",
+      "numpy",
+      "openai",
+      "os",
+      "pathlib",
+      "platform",
+      "pydantic",
+      "pydantic_ai",
+      "re",
+      "requests",
+      "shutil",
+      "sklearn",
+      "statistics",
+      "subprocess",
+      "sys",
+      "time",
+      "typing",
+      "urllib",
+      "uuid",
+      "zipfile"
+    ],
+    "resolved_distribution_versions": {
+      "beautifulsoup4": "4.13.5",
+      "matplotlib": "3.10.0",
+      "numpy": "2.0.2",
+      "openai": "2.45.0",
+      "pydantic": "2.13.4",
+      "requests": "2.32.4",
+      "scikit-learn": "1.6.1"
+    },
+    "unresolved_import_roots": [
+      "chromadb",
+      "pydantic_ai"
+    ],
+    "requirements_line_count": 8,
+    "requirements_sha256": "852dd913c67508032d69084c485f68c7b0fe5910f6d4ed9cdc8aacb25bd689ee",
+    "requirements_path": "/content/repository_staging/requirements.txt"
+  },
+  "reconstructed_file_manifest": {
+    "path": "/content/repository_staging/data/audit/file_manifest.json",
+    "sha256": "3216e671eeb1982d7b38b0c1d832d99981efe9e549a6fe9e8d66829d39ce29b0",
+    "file_count": 3,
+    "manifest_status": "RECONSTRUCTED_DURING_CLOSEOUT",
+    "original_phase4_manifest_available": false
+  },
+  "validation_checks": {
+    "phase5_audit_recovered": true,
+    "phase6_validation_recovered": true,
+    "recovered_checksums_match": true,
+    "requirements_created": true,
+    "requirements_audit_created": true,
+    "file_manifest_reconstructed": true,
+    "original_manifest_limitation_preserved": true,
+    "repository_not_modified": true
+  },
+  "security": {
+    "repository_modified": false,
+    "credentials_used": false,
+    "confidential_client_data_used": false
+  },
+  "artifacts": {
+    "recovery_audit_json": "/content/data/audit/phase9_3_verified_recovery_and_reconstruction.json",
+    "requirements_audit_json": "/content/data/audit/phase9_3_requirements_reconstruction.json",
+    "recovery_register_csv": "/content/outputs/phase9/phase9_3_recovered_artifact_register.csv",
+    "report": "/content/reports/phase9_3_verified_recovery_and_reconstruction.md"
+  }
+}

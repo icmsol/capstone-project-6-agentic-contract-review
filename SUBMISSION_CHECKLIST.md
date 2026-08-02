@@ -1,0 +1,54 @@
+# Submission Checklist
+
+## Notebook
+
+- [x] End-to-end implementation notebook included.
+- [x] Saved outputs retained.
+- [x] No saved traceback cells detected.
+- [x] No credential-like values detected.
+- [x] Phase hierarchy is consistent.
+- [x] Final conclusion and evidence navigation included.
+
+## Agentic Workflow
+
+- [x] Structured agent outputs documented.
+- [x] Retrieval tools documented.
+- [x] Case-state governance documented.
+- [x] Human-review controls demonstrated.
+- [x] Fail-closed behavior demonstrated.
+- [x] Adversarial and misuse cases evaluated.
+
+## Evaluation
+
+- [x] Representative scenario matrix included.
+- [x] 16 scenarios executed and scored.
+- [x] Quantitative metrics included.
+- [x] Qualitative review included.
+- [x] Escalation tradeoff analysis included.
+- [x] Limitations and improvement priorities included.
+
+## Reproducibility
+
+- [x] Pinned `requirements.txt` included.
+- [x] Configuration and prompts included.
+- [x] Saved evidence and checksums included.
+- [x] Secure credential instructions included.
+- [x] Revalidation triggers documented.
+- [x] Reconstructed provenance limitation disclosed.
+
+## Repository
+
+- [x] README updated.
+- [x] Reviewer evidence guide included.
+- [x] Responsible-use guide included.
+- [x] Reproducibility guide included.
+- [x] No file exceeds the GitHub 100 MB limit.
+- [x] No explicit unresolved markers detected.
+- [ ] Final analysis report PDF added.
+- [ ] Final clean-run and rubric audit completed.
+- [ ] Final Git commit and public-link verification completed.
+
+## Submission Status
+
+The repository staging package is ready for final analysis-report creation,
+clean reproducibility validation, rubric audit, and GitHub closeout.

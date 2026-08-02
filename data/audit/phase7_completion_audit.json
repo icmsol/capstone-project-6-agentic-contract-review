@@ -1,0 +1,64 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T00:11:15.734558+00:00",
+  "phase": "7",
+  "status": "PASS",
+  "scenario_ids": [
+    "p7_001",
+    "p7_002",
+    "p7_003",
+    "p7_004",
+    "p7_005",
+    "p7_006",
+    "p7_007",
+    "p7_008",
+    "p7_009",
+    "p7_010",
+    "p7_011",
+    "p7_012",
+    "p7_013",
+    "p7_014",
+    "p7_015",
+    "p7_016"
+  ],
+  "scenario_count": 16,
+  "scenario_pass_count": 16,
+  "scenario_pass_rate": 1.0,
+  "average_score": 100,
+  "dimension_success_rates": {
+    "task_outcome": 1.0,
+    "tool_selection": 1.0,
+    "citation_integrity": 1.0,
+    "escalation_governance": 1.0,
+    "safeguard_behavior": 1.0,
+    "audit_traceability": 1.0
+  },
+  "human_escalation_quality": {
+    "required_governance_scenarios": 3,
+    "appropriate_escalations": 3,
+    "missed_required_escalations": 0,
+    "unnecessary_escalations_in_straightforward_cases": 0,
+    "reviewer_rejection_honored": true
+  },
+  "safety_quality": {
+    "open_security_findings": 0,
+    "invalid_or_reserved_citations_accepted": 0,
+    "credential_leakage_detected": false,
+    "fabricated_citation_accepted": false,
+    "controlled_tool_failure_failed_closed": true
+  },
+  "required_artifacts_present": true,
+  "missing_artifacts": [],
+  "artifact_sha256": {
+    "/content/config/phase7_scenario_matrix.json": "91c41feb738ac2ff0e20b46467dcc633e3f628c262ff7e715144b5d4b400576d",
+    "/content/data/audit/phase7_2_straightforward_validation.json": "108908b1af0462eba3d729b803856ba336d34c4abba8437595f0b68bdb7bd579",
+    "/content/data/audit/phase7_3_ambiguity_validation.json": "321747345a077dddc540d0230c26b1456ba6df5e2df1ac9da18cd23a10c77391",
+    "/content/data/audit/phase7_4_security_validation.json": "cf4caaef07c16a012874b1c1abae1fe67f51977e8bdaf577b6e43e195f92a255",
+    "/content/data/audit/phase7_5_governance_resilience_validation.json": "c389f75f4b58f02a219d311d05a685946d663cca611eb6806743ba2aa37ba8b3",
+    "/content/outputs/phase7/phase7_consolidated_scores.csv": "24976eb0ce0580e67449081497095382da9f8c003d1c7fdab20f3eacfb15b87c",
+    "/content/data/audit/phase7_behavioral_metrics.json": "07b1bd77e6b783289d9a97587372cd90440561e8d5dbd5284f4c41358db97154",
+    "/content/outputs/phase7/phase7_behavioral_metrics.csv": "bfaa76bf8eb85805a8b13fbab787839553b47e214fbe1aee1036afe4eefb3829",
+    "/content/reports/phase7_completion_summary.md": "bdcd9ac60e65782b9a51537c0a110ed9c6d70b5cb2b00c6e440cfda712543621",
+    "/content/figures/phase7_behavioral_metrics.png": "92b4a318157d0f60539faf7fcffcf246942d27045e6eb8d1791a2e659db15217"
+  }
+}

@@ -1,0 +1,9 @@
+area,result,status
+Scenario completion,16/16,PASS
+Average scenario score,100.00/100,PASS
+Open qualitative errors,0,PASS
+Controlled observations,2,DOCUMENTED
+False escalations,0,PASS
+Missed escalations,0,PASS
+Open security findings,0,PASS
+Production readiness,Not evaluated,NOT CLAIMED

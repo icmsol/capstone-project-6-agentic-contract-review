@@ -1,0 +1,2 @@
+issue_id,category,severity,cell_index,observation,recommended_action,required_before_submission,source_preview
+NB4-EMP-001,Empty Cells,Low,58,"Current saved notebook contains empty cells at indices: 58, 59.",Delete empty cells that do not intentionally provide spacing.,False,

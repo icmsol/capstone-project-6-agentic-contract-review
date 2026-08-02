@@ -1,0 +1,84 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T16:28:08.538270+00:00",
+  "phase": "8.4",
+  "activity": "Corrected notebook cleanup validation",
+  "status": "PASS",
+  "selected_notebook": {
+    "path": "/content/drive/MyDrive/Colab Notebooks/agentic_system.ipynb",
+    "sha256": "636c95846ef32cf0391ea1888281ddd3e50f1f4c9d2973036ced2796e1b6e6a0",
+    "cell_count": 60
+  },
+  "rule_correction": {
+    "original_problem": "The Phase 8.2 marker rule treated ordinary uses of words such as 'temporary' and 'draft' as unresolved cleanup markers.",
+    "corrected_behavior": "Only explicit standalone work tags such as TODO:, FIXME:, PLACEHOLDER:, REMOVE BEFORE SUBMISSION, TEMP CELL, or DRAFT ONLY are treated as unresolved markers."
+  },
+  "reconciled_phase8_2_items": [
+    {
+      "prior_issue_id": "NB-MRK-001",
+      "prior_category": "Temporary Marker",
+      "prior_cell_index": 23,
+      "current_status": "Superseded — No Edit Required",
+      "resolution": "False positive from the original broad keyword rule. Ordinary prose containing 'temporary' or 'draft' is not an unresolved submission marker."
+    },
+    {
+      "prior_issue_id": "NB-MRK-002",
+      "prior_category": "Temporary Marker",
+      "prior_cell_index": 36,
+      "current_status": "Superseded — No Edit Required",
+      "resolution": "False positive from the original broad keyword rule. Ordinary prose containing 'temporary' or 'draft' is not an unresolved submission marker."
+    },
+    {
+      "prior_issue_id": "NB-MRK-003",
+      "prior_category": "Temporary Marker",
+      "prior_cell_index": 46,
+      "current_status": "Superseded — No Edit Required",
+      "resolution": "False positive from the original broad keyword rule. Ordinary prose containing 'temporary' or 'draft' is not an unresolved submission marker."
+    },
+    {
+      "prior_issue_id": "NB-MRK-004",
+      "prior_category": "Temporary Marker",
+      "prior_cell_index": 54,
+      "current_status": "Superseded — No Edit Required",
+      "resolution": "False positive from the original broad keyword rule. Ordinary prose containing 'temporary' or 'draft' is not an unresolved submission marker."
+    }
+  ],
+  "current_findings": {
+    "explicit_unresolved_markers": [],
+    "saved_error_outputs": [],
+    "credential_pattern_hits": [],
+    "incorrect_phase_headings": [],
+    "empty_cells": [
+      58,
+      59
+    ],
+    "duplicate_headings": {},
+    "issues": [
+      {
+        "issue_id": "NB4-EMP-001",
+        "category": "Empty Cells",
+        "severity": "Low",
+        "cell_index": 58,
+        "observation": "Current saved notebook contains empty cells at indices: 58, 59.",
+        "recommended_action": "Delete empty cells that do not intentionally provide spacing.",
+        "required_before_submission": false,
+        "source_preview": ""
+      }
+    ]
+  },
+  "summary": {
+    "required_issue_count": 0,
+    "optional_issue_count": 1,
+    "total_issue_count": 1
+  },
+  "security": {
+    "credential_values_written_to_report": false,
+    "notebook_modified": false,
+    "confidential_client_data_used": false
+  },
+  "artifacts": {
+    "validation_json": "/content/data/audit/phase8_4_corrected_notebook_cleanup_validation.json",
+    "corrected_cleanup_register_csv": "/content/outputs/phase8/phase8_4_corrected_notebook_cleanup_register.csv",
+    "report": "/content/reports/phase8_4_corrected_notebook_cleanup_validation.md"
+  }
+}

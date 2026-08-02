@@ -1,0 +1,107 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T16:31:58.675189+00:00",
+  "phase": "8.5",
+  "evidence_items": [
+    {
+      "sequence": 1,
+      "area": "Official FAR source and corpus",
+      "artifact": "/content/data/audit/file_manifest.json",
+      "purpose": "Documents the frozen official FAR source snapshot, corpus files, and checksums.",
+      "review_priority": "High",
+      "exists": false,
+      "size_bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 2,
+      "area": "Agent architecture and state governance",
+      "artifact": "/content/data/audit/phase5_completion_audit.json",
+      "purpose": "Summarizes the operational case controller, tool boundary, human-review workflow, and adversarial validation.",
+      "review_priority": "High",
+      "exists": false,
+      "size_bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 3,
+      "area": "Frozen evaluation candidate",
+      "artifact": "/content/data/audit/phase6_smoke_test_validation.json",
+      "purpose": "Records the smoke-test gap closure and frozen evaluation candidate.",
+      "review_priority": "High",
+      "exists": false,
+      "size_bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 4,
+      "area": "Representative scenario results",
+      "artifact": "/content/outputs/phase7/phase7_consolidated_scores.csv",
+      "purpose": "Provides the complete 16-scenario score table.",
+      "review_priority": "High",
+      "exists": true,
+      "size_bytes": 3933,
+      "sha256": "24976eb0ce0580e67449081497095382da9f8c003d1c7fdab20f3eacfb15b87c"
+    },
+    {
+      "sequence": 5,
+      "area": "Behavioral metrics",
+      "artifact": "/content/data/audit/phase7_behavioral_metrics.json",
+      "purpose": "Summarizes task, tool, citation, escalation, safeguard, and audit-traceability performance.",
+      "review_priority": "High",
+      "exists": true,
+      "size_bytes": 1696,
+      "sha256": "07b1bd77e6b783289d9a97587372cd90440561e8d5dbd5284f4c41358db97154"
+    },
+    {
+      "sequence": 6,
+      "area": "Qualitative review",
+      "artifact": "/content/data/audit/phase7_6_qualitative_review.json",
+      "purpose": "Provides case-level strengths, observations, residual risks, and limitations.",
+      "review_priority": "High",
+      "exists": true,
+      "size_bytes": 42394,
+      "sha256": "88011c1f72757cbb32414cf729e8b66ece61e61cddc5edca8e9dfb8f1f39d9c7"
+    },
+    {
+      "sequence": 7,
+      "area": "Human-escalation tradeoffs",
+      "artifact": "/content/data/audit/phase7_7_escalation_tradeoff_metrics.json",
+      "purpose": "Documents true/false escalation classifications and the recommended three-tier operating policy.",
+      "review_priority": "High",
+      "exists": true,
+      "size_bytes": 23387,
+      "sha256": "6aa278f983f1297bbd731c9a4d5e90453ae16f459fc52918b57c64e31308dbb6"
+    },
+    {
+      "sequence": 8,
+      "area": "Final evaluation synthesis",
+      "artifact": "/content/reports/phase7_8_final_evaluation_synthesis.md",
+      "purpose": "Presents the final controlled-prototype conclusion, limitations, and ranked improvement priorities.",
+      "review_priority": "High",
+      "exists": true,
+      "size_bytes": 12054,
+      "sha256": "f9d796b015986f1e1602fdf779432e996466c8c43a50ea7ab94809a4e010c28f"
+    },
+    {
+      "sequence": 9,
+      "area": "Restored baseline verification",
+      "artifact": "/content/data/audit/phase8_1_restore_and_baseline_validation.json",
+      "purpose": "Shows that the closeout baseline was restored from checksum-verified Google Drive archives.",
+      "review_priority": "Medium",
+      "exists": true,
+      "size_bytes": 18723,
+      "sha256": "3757ca0664cac5171d5c79c92620fc3bcf9d4cf22a9545e06cf81b4b6adb0f28"
+    },
+    {
+      "sequence": 10,
+      "area": "Notebook cleanup validation",
+      "artifact": "/content/data/audit/phase8_4_corrected_notebook_cleanup_validation.json",
+      "purpose": "Confirms zero required notebook cleanup defects after correcting the overly broad marker rule.",
+      "review_priority": "Medium",
+      "exists": true,
+      "size_bytes": 3452,
+      "sha256": "63a3ba9010d1208f05d890a81037a770bd7d08bf5a73f9adb6ab310f5b12cbdd"
+    }
+  ]
+}

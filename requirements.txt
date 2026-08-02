@@ -1,0 +1,13 @@
+# Reconstructed from the executed project notebook during closeout.
+# Explicit install commands and imported third-party distributions were
+# resolved against the validated Colab environment.
+# Generated: 2026-08-02T17:00:49.856592+00:00
+
+beautifulsoup4==4.13.5
+matplotlib==3.10.0
+numpy==2.0.2
+openai==2.45.0
+pydantic-ai-slim[openai]
+pydantic==2.13.4
+requests==2.32.4
+scikit-learn==1.6.1

@@ -1,0 +1,6 @@
+issue_id,category,severity,cell_index,heading_or_context,observation,recommended_action,required_before_submission
+NB-MRK-001,Temporary Marker,Medium,23,temporary,A temporary or draft marker appears in notebook source.,Review the cell and remove or resolve the marker before submission.,True
+NB-MRK-002,Temporary Marker,Medium,36,draft,A temporary or draft marker appears in notebook source.,Review the cell and remove or resolve the marker before submission.,True
+NB-MRK-003,Temporary Marker,Medium,46,draft,A temporary or draft marker appears in notebook source.,Review the cell and remove or resolve the marker before submission.,True
+NB-MRK-004,Temporary Marker,Medium,54,temporary,A temporary or draft marker appears in notebook source.,Review the cell and remove or resolve the marker before submission.,True
+NB-EMP-001,Empty Cells,Low,55,1 empty cells,The notebook contains empty cells at indices: 55.,Delete empty cells that do not intentionally provide spacing.,False
