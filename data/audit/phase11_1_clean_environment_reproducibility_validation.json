@@ -1,0 +1,91 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T20:57:18.005267+00:00",
+  "phase": "11.1",
+  "activity": "Clean-environment dependency and offline reproducibility validation",
+  "status": "PASS",
+  "validation_scope": {
+    "clean_virtual_environment": true,
+    "fresh_dependency_install": true,
+    "pinned_version_comparison": true,
+    "third_party_import_validation": true,
+    "notebook_structure_validation": true,
+    "offline_evidence_revalidation": true,
+    "live_api_workflow_execution": false,
+    "live_official_source_download": false
+  },
+  "validation_checks": {
+    "phase10_4_acceptance_pass": true,
+    "requirements_all_pinned": true,
+    "clean_environment_created": true,
+    "requirements_install_pass": true,
+    "required_versions_match": true,
+    "pip_dependency_check_pass": true,
+    "third_party_imports_pass": true,
+    "saved_notebook_tracebacks_equal_zero": true,
+    "required_evidence_complete": true,
+    "offline_evidence_assertions_pass": true,
+    "production_readiness_not_claimed": true
+  },
+  "requirements_repair": {
+    "initially_unpinned_count": 0,
+    "repair_count": 0,
+    "records": [],
+    "notebook_dependency_addition_count": 1,
+    "notebook_dependency_additions": [
+      {
+        "import_root": "chromadb",
+        "distribution": "chromadb",
+        "added_requirement": "chromadb==1.5.9",
+        "resolved_version": "1.5.9",
+        "resolution_report": "/content/phase11_1_pip_resolution_8cb7197b77fe.json",
+        "resolution_basis": "pip dry-run compatibility resolution during Phase 11.1 closeout; not represented as the unavailable original runtime version"
+      }
+    ],
+    "requirements_sha256_after_repair": "2d33ca1e84020ac1b3e7d5fbe862532d385a771ceb689f511c93d9d23aba5666",
+    "provenance_boundary": "Any package resolved through pip dry-run was pinned as a Phase 11.1 closeout baseline and is not represented as proof of the unavailable original runtime version."
+  },
+  "environment": {
+    "root": "/content/cp6_repro_env",
+    "python": "/content/cp6_repro_env/bin/python",
+    "creation_method": "virtualenv --no-download",
+    "creation_seconds": 0.43762826919555664,
+    "python_version": "Python 3.12.13",
+    "installation_seconds": 98.22155404090881,
+    "colab_pythonpath_removed": true,
+    "matplotlib_backend": "Agg",
+    "pip_check_passed": true,
+    "pip_check_output": "No broken requirements found.",
+    "requirement_line_count": 13,
+    "validated_import_count": 13
+  },
+  "notebook": {
+    "path": "/content/repository_staging/agentic_system.ipynb",
+    "sha256": "f3033de8b337358f49309d5cea4bad880c304242a42c04c2a7c44e33c71493d5",
+    "total_cells": 83,
+    "markdown_cells": 44,
+    "code_cells": 39,
+    "executed_code_cells": 33,
+    "saved_output_count": 46,
+    "saved_traceback_count": 0
+  },
+  "offline_evidence": {
+    "required_artifact_count": 15,
+    "missing_artifact_count": 0,
+    "assertion_count": 8,
+    "failed_assertion_count": 0
+  },
+  "known_boundary": {
+    "full_live_api_rerun_completed": false,
+    "reason": "Phase 11.1 validates environment reproducibility and the preserved offline evidence package without consuming API resources or redownloading the official source. A controlled live rerun decision is addressed separately.",
+    "production_readiness_claim": "NOT CLAIMED"
+  },
+  "artifacts": {
+    "install_log": "/content/repository_staging/outputs/phase11/phase11_1_clean_environment_install.log",
+    "package_inventory": "/content/repository_staging/outputs/phase11/phase11_1_clean_environment_packages.csv",
+    "import_results": "/content/repository_staging/outputs/phase11/phase11_1_import_validation.csv",
+    "offline_evidence_results": "/content/repository_staging/outputs/phase11/phase11_1_offline_evidence_revalidation.csv",
+    "audit": "/content/repository_staging/data/audit/phase11_1_clean_environment_reproducibility_validation.json",
+    "report": "/content/repository_staging/reports/phase11_1_clean_environment_reproducibility_validation.md"
+  }
+}

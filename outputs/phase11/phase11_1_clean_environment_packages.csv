@@ -1,0 +1,14 @@
+requirement,distribution,expected_version,installed_version,version_match
+beautifulsoup4==4.13.5,beautifulsoup4,4.13.5,4.13.5,True
+matplotlib==3.10.0,matplotlib,3.10.0,3.10.0,True
+numpy==2.0.2,numpy,2.0.2,2.0.2,True
+openai==2.45.0,openai,2.45.0,2.45.0,True
+pydantic-ai-slim[openai]==2.22.0,pydantic-ai-slim,2.22.0,2.22.0,True
+pydantic==2.13.4,pydantic,2.13.4,2.13.4,True
+requests==2.32.4,requests,2.32.4,2.32.4,True
+scikit-learn==1.6.1,scikit-learn,1.6.1,1.6.1,True
+python-docx==1.2.0,python-docx,1.2.0,1.2.0,True
+reportlab==5.0.0,reportlab,5.0.0,5.0.0,True
+PyMuPDF==1.28.0,PyMuPDF,1.28.0,1.28.0,True
+Pillow==12.3.0,Pillow,12.3.0,12.3.0,True
+chromadb==1.5.9,chromadb,1.5.9,1.5.9,True

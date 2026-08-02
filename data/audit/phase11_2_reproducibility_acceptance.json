@@ -1,0 +1,59 @@
+{
+  "project_name": "ICM Contract Evidence and Escalation Agent",
+  "created_at_utc": "2026-08-02T21:02:51.584582+00:00",
+  "phase": "11.2",
+  "activity": "Reproducibility acceptance and Phase 11 GitHub checkpoint",
+  "status": "PASS",
+  "reproducibility_decision": "ACCEPTED_WITH_DOCUMENTED_LIVE_RERUN_BOUNDARY",
+  "live_rerun_disposition": "NOT_REQUIRED_FOR_CURRENT_FROZEN_CANDIDATE",
+  "decision_basis": [
+    "A new isolated virtual environment was created using virtualenv --no-download.",
+    "13 pinned requirements installed successfully.",
+    "Installed versions matched the pinned requirements and pip dependency validation passed.",
+    "13 third-party imports and targeted smoke tests passed.",
+    "15 required evidence artifacts were present.",
+    "8 offline evidence assertions passed with no failures.",
+    "The saved notebook contains no traceback outputs.",
+    "The frozen evaluation candidate and its 16-scenario evidence package remain unchanged."
+  ],
+  "live_rerun_rationale": [
+    "A new live model execution would create a new stochastic result set rather than reproduce the already frozen candidate exactly.",
+    "Any new live outputs would require candidate identification, full representative re-evaluation, qualitative review, escalation analysis, report regeneration, and another closeout cycle.",
+    "The current objective is to validate the submitted frozen candidate, its environment, and its preserved evidence—not to replace it with a newly generated candidate.",
+    "A live rerun remains appropriate after a model, prompt, corpus, retrieval, dependency, or governance change."
+  ],
+  "phase11_1_summary": {
+    "environment_creation_method": "virtualenv --no-download",
+    "pinned_requirement_count": 13,
+    "validated_import_count": 13,
+    "pip_check_passed": true,
+    "required_artifact_count": 15,
+    "missing_artifact_count": 0,
+    "offline_assertion_count": 8,
+    "failed_assertion_count": 0,
+    "requirements_repair": {
+      "initially_unpinned_count": 0,
+      "repair_count": 0,
+      "records": [],
+      "notebook_dependency_addition_count": 1,
+      "notebook_dependency_additions": [
+        {
+          "import_root": "chromadb",
+          "distribution": "chromadb",
+          "added_requirement": "chromadb==1.5.9",
+          "resolved_version": "1.5.9",
+          "resolution_report": "/content/phase11_1_pip_resolution_8cb7197b77fe.json",
+          "resolution_basis": "pip dry-run compatibility resolution during Phase 11.1 closeout; not represented as the unavailable original runtime version"
+        }
+      ],
+      "requirements_sha256_after_repair": "2d33ca1e84020ac1b3e7d5fbe862532d385a771ceb689f511c93d9d23aba5666",
+      "provenance_boundary": "Any package resolved through pip dry-run was pinned as a Phase 11.1 closeout baseline and is not represented as proof of the unavailable original runtime version."
+    }
+  },
+  "boundaries": {
+    "full_live_api_rerun_completed": false,
+    "frozen_candidate_replaced": false,
+    "strict_rubric_audit_pending": true,
+    "production_readiness_claim": "NOT CLAIMED"
+  }
+}

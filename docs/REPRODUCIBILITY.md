@@ -122,3 +122,32 @@ history, loose Google Drive files, or the searched project archives. The
 repository therefore includes a transparently reconstructed closeout manifest.
 It records the currently verified source and corpus files and does not claim to
 be the unavailable original.
+
+## Phase 11 Clean-Environment Validation
+
+The final repository package was tested in a newly created isolated Python
+environment.
+
+- Environment creation method:
+  `virtualenv --no-download`
+- Pinned requirements installed:
+  **13**
+- Version mismatches: **0**
+- `pip check`: **PASS**
+- Third-party imports and smoke tests:
+  **13**
+- Saved notebook traceback outputs: **0**
+- Missing required evidence artifacts: **0**
+- Failed offline evidence assertions: **0**
+
+The full live API workflow was not rerun during closeout. A new live model
+execution would create a new stochastic candidate and would require complete
+re-evaluation. The current frozen candidate, its executed notebook, and its
+preserved evidence package remain the submission baseline.
+
+See:
+
+- `reports/phase11_1_clean_environment_reproducibility_validation.md`
+- `reports/phase11_2_reproducibility_acceptance.md`
+- `data/audit/phase11_1_clean_environment_reproducibility_validation.json`
+- `data/audit/phase11_2_reproducibility_acceptance.json`

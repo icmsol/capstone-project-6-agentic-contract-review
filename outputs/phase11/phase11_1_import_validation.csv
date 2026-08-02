@@ -1,0 +1,22 @@
+distribution,import_name,source,passed,reported_module_version,error
+beautifulsoup4,bs4,requirements.txt,True,4.13.5,
+matplotlib,matplotlib,requirements.txt,True,3.10.0,
+numpy,numpy,requirements.txt,True,2.0.2,
+openai,openai,requirements.txt,True,2.45.0,
+pydantic-ai-slim,pydantic_ai,requirements.txt,True,2.22.0,
+pydantic,pydantic,requirements.txt,True,2.13.4,
+requests,requests,requirements.txt,True,2.32.4,
+scikit-learn,sklearn,requirements.txt,True,1.6.1,
+python-docx,docx,requirements.txt,True,1.2.0,
+reportlab,reportlab,requirements.txt,True,5.0.0,
+PyMuPDF,fitz,requirements.txt,True,1.28.0,
+Pillow,PIL,requirements.txt,True,12.3.0,
+chromadb,chromadb,requirements.txt,True,1.5.9,"/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   0%|          | 0.00/79.3M [00:00<?, ?iB/s]
+/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   1%|          | 0.98M/79.3M [00:00<00:08, 9.28MiB/s]
+/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  13%|█▎        | 9.96M/79.3M [00:00<00:01, 57.1MiB/s]
+/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  26%|██▋       | 20.9M/79.3M [00:00<00:00, 82.7MiB/s]
+/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  42%|████▏     | 33.2M/79.3M [00:00<00:00, 101MiB/s] 
+/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  58%|█████▊    | 46.1M/79.3M [00:00<00:00, 113MiB/s]
+/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  73%|███████▎  | 58.1M/79.3M [00:00<00:00, 117MiB/s]
+/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  89%|████████▉ | 70.6M/79.3M [00:00<00:00, 122MiB/s]
+/root/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz: 100%|██████████| 79.3M/79.3M [00:00<00:00, 104MiB/s]"

@@ -46,7 +46,8 @@
 - [x] No explicit unresolved markers detected.
 - [x] Final analysis report PDF added.
 - [x] Manual visual report review completed.
-- [ ] Final clean-run and rubric audit completed.
+- [x] Clean-environment reproducibility validation completed.
+- [ ] Final strict rubric audit completed.
 - [ ] Final Git commit and public-link verification completed.
 
 ## Submission Status
