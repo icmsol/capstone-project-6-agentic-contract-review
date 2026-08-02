@@ -230,5 +230,4 @@ The shorter three-page overview is preserved separately as
 - **Open gaps:** 0
 - **Required report filenames:** 3/3 complete
 - **Public reviewer access:** PASS
-- **Platform submission:** PENDING USER ACTION
 - **Production readiness:** NOT CLAIMED
